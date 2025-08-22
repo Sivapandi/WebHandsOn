@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "VJOfAz0OSgLlfP0+x4u3krSrhKvDcBsRQYmr7xTkqWQ=",
+  "Source": "GitWebApi",
+  "BasePath": "_content/GitWebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
