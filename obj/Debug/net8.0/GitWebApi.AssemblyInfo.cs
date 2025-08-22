@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GitWebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84de3f91bf38cb4cad61517e8b5255a4fd676f38")]
 [assembly: System.Reflection.AssemblyProductAttribute("GitWebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GitWebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
